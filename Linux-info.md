@@ -1,5 +1,6 @@
-## Linux info:
-If bakkesmod works using proton/wine, the plugin *should* also work fine. I have yet to test it though.
+The plugin and rlpi service *can* work on Linux. However, caveats follow.
+
+The plugin should work fine if you have bakkesmod working with Proton. I have not tested it yet though.
 
 As for the script, the major problem that you can face on linux is the requests can fail with a 403 forbidden error. I have yet to pin down the issue, but I believe it has to do with the version of a curl dependency, potentially openssl. If you are on a bleeding edge distro like arch, you should have no issues. However, debian systems for example will have this issue as of now.
 
@@ -29,4 +30,4 @@ def curl_conf(url, useragentarray):
     return r.content
 ```
 
-The catch is that the website certificate is not checked here. I have not found a better way to ping this API with httpx. Nor do I know why curl --insecure fails but this doesn't. 
+The catch is that the website certificate is not checked here. I have not found a better (functioning) way to ping this API with httpx. Nor do I know why curl --insecure fails but this doesn't.
