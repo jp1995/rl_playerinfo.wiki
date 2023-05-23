@@ -1,5 +1,3 @@
-## Running the service on a remote machine
-
 By default the plugin pushes data to localhost:8371
 
 However, the rlpi service can be moved to an external machine (like a raspberry pi).
