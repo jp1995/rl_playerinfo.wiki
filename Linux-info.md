@@ -30,4 +30,4 @@ def curl_conf(url, useragentarray):
     return r.content
 ```
 
-The catch is that the website certificate is not checked here. I have not found a better (functioning) way to ping this API with httpx. Nor do I know why curl --insecure fails but this doesn't.
+The catch is that the website certificate is not checked here. I have not found a better (functioning) way to ping this API with httpx. Nor do I know why curl --insecure fails universally, but this doesn't.
