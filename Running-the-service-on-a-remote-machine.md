@@ -9,3 +9,5 @@ To do this, simply head to the Bakkesmod Settings (F2) -> Plugins and find Match
 Now when you run the script on your remote machine, you should be able to see it receiving data.
 
 You may need to allow the connection through a firewall, although it should be fine over a LAN connection.
+
+### ## NOTE: If you want to run the script on some version of Linux, make sure to read the relevant wiki page.
