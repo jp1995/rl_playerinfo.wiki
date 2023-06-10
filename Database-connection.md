@@ -9,6 +9,6 @@ def main(self):
         self.handleDBdata(self.api_resps)
 ```
 
-NOTE:
+The database push has a check to only do it for ranked game modes. If you want to log casual games as well, leave the conditional commented out and unindent the handleDBdata call.
 
-The database push has a check to only do it for ranked game modes. This can be removed if you want to log casual games as well, but that can currently result in duplicate entries of players as one player leaves, a new player joins and all players are pushed into the database again. I could (and should) write more code to account for that, but I don't care much for casual logs and I haven't got around to it yet.
+The database pushes are cached so that duplicates are not pushed in a small timeframe.
