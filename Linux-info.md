@@ -2,7 +2,9 @@ The plugin and rlpi service *can* work on Linux. However, caveats follow.
 
 The plugin should work fine if you have bakkesmod working with Proton. I have not tested it yet though.
 
-As for the script, the major problem that you can face on linux is the requests can fail with a 403 forbidden error. I have yet to pin down the issue, but I believe it has to do with the version of a curl dependency, potentially openssl. If you are on a bleeding edge distro like arch, you should have no issues. However, debian systems for example will have this issue as of now.
+As for the script, and as the API disclaimer states, the current solution is basically a hack that coincidentally works around certain access restrictions. This hack has issues.
+
+The major problem that you can face on linux is the requests can fail with a 403 forbidden error. I have yet to pin down the issue, but I believe it has to do with the version of a curl dependency, potentially openssl. If you are on a bleeding edge distro like arch, you should have no issues (for now). However, debian systems for example will have this issue as of now.
 
 You may opt to manually build curl and it's dependencies to match the following output:
 ![YhOeUME](https://github.com/jp1995/rl_playerinfo/assets/8545997/732cbfb3-b463-4114-b2c2-5ca6656d6200)
